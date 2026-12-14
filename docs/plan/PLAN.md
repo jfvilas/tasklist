@@ -9,11 +9,10 @@
 > popups como ventanas (D37–D38, imagen 0.2.2). Lo que queda está en el backlog (§6). Cuelga del [PRD](PRD.md) (D1–D38) y
 > no repite ni su problema ni sus decisiones de producto. **D15: es diversión, no negocio.**
 >
-> **Dónde vive:** `~/github/kwirth/plugins/tasklist`, repo anidado (rama `master`, identidad `jfvilas`) **sin
-> remoto** y gitignorado en el core. Se sube a master de github.com/jfvilas/kwirth con `git subtree`, desde
-> `~/github/jfvilas/kwirth`:
-> `git pull --ff-only origin master && git subtree pull --prefix plugins/tasklist ~/github/kwirth/plugins/tasklist master && git push origin master`
-> (el primer envío, con `git subtree add`). ⛔ No ponerle `origin` al repo anidado.
+> **Dónde vive:** `~/github/kwirth/plugins/tasklist`, repo anidado (rama `master`, identidad `jfvilas`) gitignorado
+> en el core, con `origin` = **github.com/jfvilas/tasklist**, su repo propio: se sube con `git push`. (Hasta el
+> 2026-12-14 se copiaba a `plugins/tasklist` de github.com/jfvilas/kwirth con `git subtree`; ese modelo se retiró:
+> jfvilas/kwirth es ahora solo el índice y el marketplace.)
 >
 > Documento **vivo y append-only**. Se para al final de **cada stream**: commit, informe y OK antes del
 > siguiente.
