@@ -8,7 +8,7 @@ by CPU, select one and press `End Process`; watch the cluster breathe on the Per
 ![Processes](https://raw.githubusercontent.com/jfvilas/tasklist/master/docs/screenshots/processes.png)
 
 - Kwirth: https://kwirthmagnify.dev — source at https://github.com/kwirthmagnify/kwirth
-- Plugin source: https://github.com/jfvilas/kwirth (folder `plugins/tasklist`)
+- Plugin source: https://github.com/jfvilas/tasklist
 - License: MIT. The window is drawn from scratch in CSS with its own icons; the one exception is the Web Browser's
   icon, Internet Explorer's logo (from svgrepo.com), kept because this is a toy. No font of Microsoft's is used,
   and the plugin is not affiliated with Microsoft. The font is Wine's Tahoma replacement (LGPL-2.1, see
