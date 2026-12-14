@@ -5,7 +5,7 @@ whose computer is a **Kubernetes cluster**. Its main program is the classic **Ta
 **Deployments**, its CPUs and network adapters the **nodes**, and its users the **namespaces**. Sort the processes
 by CPU, select one and press `End Process`; watch the cluster breathe on the Performance tab.
 
-![Processes](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/tasklist/docs/screenshots/processes.png)
+![Processes](https://raw.githubusercontent.com/jfvilas/tasklist/master/docs/screenshots/processes.png)
 
 - Kwirth: https://kwirthmagnify.dev — source at https://github.com/kwirthmagnify/kwirth
 - Plugin source: https://github.com/jfvilas/kwirth (folder `plugins/tasklist`)
@@ -78,19 +78,19 @@ is there, disabled, until Kwirth lets a channel close its own tab. **All Program
 with its own submenu — **Accessories** (Notepad, 3270 Terminal, 5250 Terminal), **Games** and **Web Apps** — and the
 programs.
 
-![The start menu](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/tasklist/docs/screenshots/start-menu.png)
+![The start menu](https://raw.githubusercontent.com/jfvilas/tasklist/master/docs/screenshots/start-menu.png)
 
 **Turn Off Computer** opens XP's dialog, the screen greyed behind it: **Turn Off** stops the channel, **Restart**
 stops it and starts it again; Stand By has no equivalent and is greyed.
 
-![Turn off computer](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/tasklist/docs/screenshots/turn-off.png)
+![Turn off computer](https://raw.githubusercontent.com/jfvilas/tasklist/master/docs/screenshots/turn-off.png)
 
 The tray's chevron shows and hides its inactive icons (Kwirth's, disabled).
 
 The **Control Panel** is an Explorer window with XP's applets in their classic view. One of them works: **Add or
 Remove Programs** (double click), where you add your own web applications. The rest are there, disabled.
 
-![The Control Panel](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/tasklist/docs/screenshots/control-panel.png)
+![The Control Panel](https://raw.githubusercontent.com/jfvilas/tasklist/master/docs/screenshots/control-panel.png)
 
 ### The Recycle Bin
 
@@ -101,7 +101,7 @@ A double click opens it: an Explorer window with what was deleted, where from (i
 **Empty Recycle Bin** (in its File menu, or on the icon's context menu) asks and forgets it all. There is no Restore:
 what Kubernetes deleted does not come back.
 
-![The Recycle Bin](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/tasklist/docs/screenshots/recycle-bin.png)
+![The Recycle Bin](https://raw.githubusercontent.com/jfvilas/tasklist/master/docs/screenshots/recycle-bin.png)
 
 ### The terminals
 
@@ -110,9 +110,9 @@ emulator's window: Session → Connect (Open, on the 5250) asks the model (24x80
 the 5250) and colour or green phosphor; Disconnect, or closing the window, stops it. They need those plugins
 installed; without them they are greyed in the menu.
 
-![3270 Terminal](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/tasklist/docs/screenshots/terminal.png)
+![3270 Terminal](https://raw.githubusercontent.com/jfvilas/tasklist/master/docs/screenshots/terminal.png)
 
-![5250 Terminal](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/tasklist/docs/screenshots/tn5250.png)
+![5250 Terminal](https://raw.githubusercontent.com/jfvilas/tasklist/master/docs/screenshots/tn5250.png)
 
 ### The Web Browser and your web applications
 
@@ -144,9 +144,9 @@ How it works:
   no volume).
 - The pod belongs to the key you opened KubernetesXP with — for a login, that login (a new login, a new pod).
 
-![Web Browser](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/tasklist/docs/screenshots/browser.png)
+![Web Browser](https://raw.githubusercontent.com/jfvilas/tasklist/master/docs/screenshots/browser.png)
 
-![Add or Remove Programs](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/tasklist/docs/screenshots/add-remove.png)
+![Add or Remove Programs](https://raw.githubusercontent.com/jfvilas/tasklist/master/docs/screenshots/add-remove.png)
 
 ### Games and other programs
 
@@ -156,17 +156,17 @@ emulator**. A program whose plugin is not installed is greyed. Closing the windo
 KubernetesXP what Kwirth gives a tab of its own (the cluster, its metrics, the channels, your preferences...), but
 for Exit: it cannot log you out of Kwirth.
 
-![Magnify](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/tasklist/docs/screenshots/magnify.png)
+![Magnify](https://raw.githubusercontent.com/jfvilas/tasklist/master/docs/screenshots/magnify.png)
 
-![Asteroids](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/tasklist/docs/screenshots/game.png)
+![Asteroids](https://raw.githubusercontent.com/jfvilas/tasklist/master/docs/screenshots/game.png)
 
-![Webamp](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/tasklist/docs/screenshots/webamp.png)
+![Webamp](https://raw.githubusercontent.com/jfvilas/tasklist/master/docs/screenshots/webamp.png)
 
-![The desktop, with Notepad](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/tasklist/docs/screenshots/notepad.png)
+![The desktop, with Notepad](https://raw.githubusercontent.com/jfvilas/tasklist/master/docs/screenshots/notepad.png)
 
 Edit, on a Deployment:
 
-![Edit](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/tasklist/docs/screenshots/edit.png)
+![Edit](https://raw.githubusercontent.com/jfvilas/tasklist/master/docs/screenshots/edit.png)
 
 ## Installing it in Kwirth
 
@@ -198,39 +198,39 @@ Performance tab shows the key's own processes and the Networking tab has no adap
 
 The desktop: the Task Manager on Performance, the taskbar under it:
 
-![The desktop](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/tasklist/docs/screenshots/desktop.png)
+![The desktop](https://raw.githubusercontent.com/jfvilas/tasklist/master/docs/screenshots/desktop.png)
 
 Performance:
 
-![Performance](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/tasklist/docs/screenshots/performance.png)
+![Performance](https://raw.githubusercontent.com/jfvilas/tasklist/master/docs/screenshots/performance.png)
 
 Networking, one adapter per node:
 
-![Networking](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/tasklist/docs/screenshots/networking.png)
+![Networking](https://raw.githubusercontent.com/jfvilas/tasklist/master/docs/screenshots/networking.png)
 
 Applications, one that answers and one that does not:
 
-![Applications](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/tasklist/docs/screenshots/applications.png)
+![Applications](https://raw.githubusercontent.com/jfvilas/tasklist/master/docs/screenshots/applications.png)
 
 End Process:
 
-![End Process](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/tasklist/docs/screenshots/end-process.png)
+![End Process](https://raw.githubusercontent.com/jfvilas/tasklist/master/docs/screenshots/end-process.png)
 
 A process's containers, in its Properties:
 
-![Properties](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/tasklist/docs/screenshots/properties.png)
+![Properties](https://raw.githubusercontent.com/jfvilas/tasklist/master/docs/screenshots/properties.png)
 
 Create New Task:
 
-![Create New Task](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/tasklist/docs/screenshots/new-task.png)
+![Create New Task](https://raw.githubusercontent.com/jfvilas/tasklist/master/docs/screenshots/new-task.png)
 
 Users, the namespaces:
 
-![Users](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/tasklist/docs/screenshots/users.png)
+![Users](https://raw.githubusercontent.com/jfvilas/tasklist/master/docs/screenshots/users.png)
 
 The tiny footprint, after a double click on the graphs:
 
-![Tiny footprint](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/tasklist/docs/screenshots/tiny-footprint.png)
+![Tiny footprint](https://raw.githubusercontent.com/jfvilas/tasklist/master/docs/screenshots/tiny-footprint.png)
 
 ## Building
 
